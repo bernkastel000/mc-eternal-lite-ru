@@ -45,8 +45,6 @@
 
 [![MC Eternal Lite - русский перевод · кадр 6](./06-ruqa-bewitchment.png)](./06-ruqa-bewitchment.png)
 
-[![MC Eternal Lite - русский перевод · кадр 7](./07-ruqa-jei.png)](./07-ruqa-jei.png)
-
 [![MC Eternal Lite - русский перевод · кадр 8](./08-ruqa-menu.png)](./08-ruqa-menu.png)
 
 [![MC Eternal Lite - русский перевод · кадр 9](./09-ruqa-quest2.png)](./09-ruqa-quest2.png)
